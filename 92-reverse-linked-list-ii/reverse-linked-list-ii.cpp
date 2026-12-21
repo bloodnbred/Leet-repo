@@ -17,6 +17,7 @@ public:
         if(left==right){
             return head;
         }
+        
         ListNode*t=head;
         ListNode*before=NULL;
         int pos = 1;
